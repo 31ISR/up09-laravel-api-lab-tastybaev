@@ -1,0 +1,273 @@
+# type: collection.insomnia.rest/5.0
+# schema_version: "5.1"
+# name: Scratch Pad
+# meta:
+#   id: wrk_scratchpad
+#   created: 1778485374006
+#   modified: 1778485374006
+#   description: ""
+# collection:
+#   - name: "123"
+#     meta:
+#       id: fld_102ba1bc09984dd9a1b192d1f142bc0c
+#       created: 1778485778204
+#       modified: 1778486322841
+#       sortKey: -1778485778204
+#       description: ""
+#     children:
+#       - url: "{{url}}/api/register"
+#         name: New Request
+#         meta:
+#           id: req_179204709af94fd8b1989b4654f8914e
+#           created: 1778485809947
+#           modified: 1778486246197
+#           isPrivate: false
+#           description: ""
+#           sortKey: -1778485805982
+#         method: POST
+#         body:
+#           mimeType: application/json
+#           text: |-
+#             {
+#                 "name": "333",
+#                 "email": "144@example.com",
+#                 "password": "password125",
+#                 "password_confirmation": "password125"
+#             }
+#         headers:
+#           - name: Content-Type
+#             value: application/json
+#           - name: User-Agent
+#             value: insomnia/12.5.0
+#             description: ""
+#             disabled: false
+#         settings:
+#           renderRequestBody: true
+#           encodeUrl: true
+#           followRedirects: global
+#           cookies:
+#             send: true
+#             store: true
+#           rebuildPath: true
+#       - url: "{{url}}/api/tickets"
+#         name: New Request
+#         meta:
+#           id: req_324d103cd90e4394bf6f348fbde3e458
+#           created: 1778485873796
+#           modified: 1778486127599
+#           isPrivate: false
+#           description: ""
+#           sortKey: -1778485805882
+#         method: POST
+#         body:
+#           mimeType: application/json
+#           text: |-
+#             {
+#                 "title": "Не работает авторизация",
+#                 "body": "При входе получаю ошибку 500."
+#             }
+#         headers:
+#           - name: Content-Type
+#             value: application/json
+#           - name: User-Agent
+#             value: insomnia/12.5.0
+#             description: ""
+#             disabled: false
+#         settings:
+#           renderRequestBody: true
+#           encodeUrl: true
+#           followRedirects: global
+#           cookies:
+#             send: true
+#             store: true
+#           rebuildPath: true
+#       - url: "{{url}}/api/tickets"
+#         name: New Request
+#         meta:
+#           id: req_3e43423e36f2488ca1ca0af52a631bbe
+#           created: 1778486143869
+#           modified: 1778487034899
+#           isPrivate: false
+#           description: ""
+#           sortKey: -1778485805782
+#         method: GET
+#         body:
+#           mimeType: application/json
+#           text: ""
+#         headers:
+#           - name: Content-Type
+#             value: application/json
+#           - name: User-Agent
+#             value: insomnia/12.5.0
+#             description: ""
+#             disabled: false
+#         settings:
+#           renderRequestBody: true
+#           encodeUrl: true
+#           followRedirects: global
+#           cookies:
+#             send: true
+#             store: true
+#           rebuildPath: true
+#       - url: "{{url}}/api/tickets/1/comments"
+#         name: New Request
+#         meta:
+#           id: req_3854fec0188a48578e2c9d94b1a17583
+#           created: 1778487091755
+#           modified: 1778487390156
+#           isPrivate: false
+#           description: ""
+#           sortKey: -1778485806082
+#         method: POST
+#         body:
+#           mimeType: application/json
+#           text: |-
+#             {
+#             "body": "Проверьте логи в storage/logs/laravel.log"
+#             }
+#         headers:
+#           - name: Content-Type
+#             value: application/json
+#           - name: User-Agent
+#             value: insomnia/12.5.0
+#             description: ""
+#             disabled: false
+#         settings:
+#           renderRequestBody: true
+#           encodeUrl: true
+#           followRedirects: global
+#           cookies:
+#             send: true
+#             store: true
+#           rebuildPath: true
+#       - url: "{{url}}/api/tickets/1"
+#         name: New Request
+#         meta:
+#           id: req_3b2ff9dabc414e349ddbfc5f3e872d3a
+#           created: 1778487446090
+#           modified: 1778487484801
+#           isPrivate: false
+#           description: ""
+#           sortKey: -1778485806182
+#         method: GET
+#         headers:
+#           - name: User-Agent
+#             value: insomnia/12.5.0
+#             description: ""
+#             disabled: false
+#         settings:
+#           renderRequestBody: true
+#           encodeUrl: true
+#           followRedirects: global
+#           cookies:
+#             send: true
+#             store: true
+#           rebuildPath: true
+#       - url: "{{url}}/api/tickets/1"
+#         name: New Request
+#         meta:
+#           id: req_c58095bf9686414597c372a20a9ff011
+#           created: 1778487490406
+#           modified: 1778487515416
+#           isPrivate: false
+#           description: ""
+#           sortKey: -1778485806282
+#         method: PUT
+#         body:
+#           mimeType: application/json
+#           text: |-
+#             {
+#                 "status": "in_progress"
+#             }
+#         headers:
+#           - name: Content-Type
+#             value: application/json
+#           - name: User-Agent
+#             value: insomnia/12.5.0
+#             description: ""
+#             disabled: false
+#         settings:
+#           renderRequestBody: true
+#           encodeUrl: true
+#           followRedirects: global
+#           cookies:
+#             send: true
+#             store: true
+#           rebuildPath: true
+#       - url: "{{url}}/api/tickets/1/comments/1"
+#         name: New Request
+#         meta:
+#           id: req_a9b925017b894014b658946ca34f8f90
+#           created: 1778487520654
+#           modified: 1778487540530
+#           isPrivate: false
+#           description: ""
+#           sortKey: -1778485806382
+#         method: DELETE
+#         headers:
+#           - name: User-Agent
+#             value: insomnia/12.5.0
+#             description: ""
+#             disabled: false
+#         settings:
+#           renderRequestBody: true
+#           encodeUrl: true
+#           followRedirects: global
+#           cookies:
+#             send: true
+#             store: true
+#           rebuildPath: true
+#       - url: "{{url}}/api/tickets/1"
+#         name: New Request
+#         meta:
+#           id: req_cbb9cb6a05ed4a379ebd68468ff38536
+#           created: 1778487544840
+#           modified: 1778487561553
+#           isPrivate: false
+#           description: ""
+#           sortKey: -1778487544840
+#         method: DELETE
+#         headers:
+#           - name: User-Agent
+#             value: insomnia/12.5.0
+#             description: ""
+#             disabled: false
+#         settings:
+#           renderRequestBody: true
+#           encodeUrl: true
+#           followRedirects: global
+#           cookies:
+#             send: true
+#             store: true
+#           rebuildPath: true
+#     authentication:
+#       type: bearer
+#       token: 2|csAasJIVHZkK9TsZOpyp97caHLCxV71gaePAv3Qc242410c9
+#       prefix: Bearer
+#     environment:
+#       url: https://studious-garbanzo-x5p69v565g9rf9pgv-8000.app.github.dev
+#       "": ""
+# cookieJar:
+#   name: Default Jar
+#   meta:
+#     id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+#     created: 1778485624284
+#     modified: 1778487563073
+#   cookies:
+#     - id: 9610bc20-0485-42b5-bb2b-a7d9f2a246eb
+#       key: .Tunnels.Relay.WebForwarding.Cookies
+#       value: CfDJ8NJJuTEdEi5KqensronCVW0vijCjXgPUrX76nhTG0nt6Z9_inZVyYH3Yz-b4NKoJkQMIb7LFaCRYmkm0qJoC9yW1zCpw8pzecmgtG-0-cXd3zTdQyrNQwwb4qaO0Wplg5yhpdTW3u12eYWZwxrMDxCaeWpV7wwSspUkc2nANlNoomCeqskX3v_zWRXGoB2HId5AjmxtmsbcrShdkdGojvv6CqHqmrKou7rKrorfiAq-ln-UcCl8yiTTcwS2Tgrl8_sriEFywHjCW4Gy1LohX8UeeOlA5dx0UrXNVU_tJnyM1O0c9AIu6W6AF-gMmmbXVpTjLd6K5NVXghZ20iMXTfhhpoMzdT1K6jaaJmIbEFtwGTUlwB9vzc-_doRy9JwxXNkhu3QahkWsH-jcZqgWDc_68wJ2lnlJzfXBp1y-7ftxs4-XZewXly7h2nnsmpQiuTaZVU-_y_Z-ahiZKdclxvuVIYapcpDG8IwRgULUwfWkiBC58dUt0DprAABUbap347VIkGqFwM1VYDJip88u6ipRfEclJGDKOWadmdyJ1eoxm-cIyldelRetgTN2m6fadOfidGa2hunUm4RyyLOo218OYH5bhEl5yzKRTZYqU_LJJZKHUr1CQFET0_a84pOEsZz0nBQc03DPMorZMYoMllSjWOSaC0j7pOixI5flqGJys-zzWTk6wbzz_W2ENL3tSZXuKNtxx6Qzxu65SqGDVdz060u4pC3cA1qQORnvmX67CWgjLZBoWT_Qc6nQeKREk9D-a37xUmTzIVr0CvF08SVjSpE_qBcY3C3D7-esoJRvLGHQR2i5kTgUImlMX5j0XQQyZy1Xw7ij5CJFjboAnGkX9kipobmJB3LtUjv4zJu9yDFjXt5DX2VUR02UHEcMvYK0eaYwyNXPKnuTu9LPJEfrFZ8PtZPKI4n25k14rv-Wc5CgNKgMbkeCaM1Cn9QsHqX6uOtNPqJny1H2n25Q8ESvVmQ8k8ccwKlJpB2UNc7kf
+#       domain: studious-garbanzo-x5p69v565g9rf9pgv-8000.app.github.dev
+#       path: /
+#       secure: true
+#       httpOnly: false
+#       extensions:
+#         - Partitioned
+#       hostOnly: true
+# environments:
+#   name: Base Environment
+#   meta:
+#     id: env_99d30891da4bdcebc63947a8fc17f076de878684
+#     created: 1778485624280
+#     modified: 1778485624280
+#     isPrivate: false

@@ -4,7 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
-
+use Illuminate\Database\Eloquent\Relations\HasMany;
 class Comment extends Model
 {
     protected $fillable = ['ticket_id', 'user_id', 'body'];
@@ -20,7 +20,7 @@ class Comment extends Model
     {
         return $this->belongsTo(User::class);
     }
-    use Illuminate\Database\Eloquent\Relations\HasMany;
+   
 
     public function tickets(): HasMany
     {
